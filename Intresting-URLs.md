@@ -8,9 +8,29 @@
 
 * [https://github.com/jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) - Python за 100 дней. На китайском, но автоперевод читать можно.
 
+### Библиотеки и тулзы (в кучу)
+
+* Pathlib
+   * [Почему вам стоит использовать pathlib](https://habr.com/ru/post/453862/) - перевод на русский. [Оригинал](https://treyhunner.com/2018/12/why-you-should-be-using-pathlib/) на английском
+
+* Overloading, Generic Functions, Interfaces, and Adaptation
+   * [PEP-3124](https://legacy.python.org/dev/peps/pep-3124/)
+   * [Пример перегрузки функции и контракта на нее](https://mypy.readthedocs.io/en/latest/more_types.html#function-overloading)
+      * [mypy](https://mypy.readthedocs.io/en/latest/index.html) - Mypy is a static type checker for Python 3 and Python 2.7
+      * [https://github.com/mrocklin/multipledispatch](https://github.com/mrocklin/multipledispatch) - A relatively sane approach to multiple dispatch in Python.
+
+### GUI
+
+* Tkinter
+   * [Курс по библиотеке Tkinter языка Python](https://ru.wikiversity.org/wiki/%D0%9A%D1%83%D1%80%D1%81_%D0%BF%D0%BE_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B5_Tkinter_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0_Python) на ru.wikiversity.org
+
 ### Анализ качества кода
 * [https://github.com/rubik/radon](https://github.com/rubik/radon) - Radon is a Python tool that computes various metrics from the source code.
    * [https://habr.com/ru/post/456150/](https://habr.com/ru/post/456150/) - Хабр: Мелкая питонячая радость #4: Radon — качество кода, измеренное в числах
+
+### Debug
+
+* winpdb - Platform independent 
 
 ## C
 
@@ -29,10 +49,14 @@
 
 * [pydantic](https://pydantic-docs.helpmanual.io/) - источник задач на реализацию подмножества этого (Nable, 23/07/2019)
 
-* [https://github.com/ve280][https://github.com/ve280] - задачи с лекциями в LaTeX и прикольными картинками, там же тьюториалы по установке системы 
+* [https://github.com/ve280](https://github.com/ve280) - задачи с лекциями в LaTeX и прикольными картинками, там же тьюториалы по установке системы 
+
+* [https://habr.com/ru/post/447614/](https://habr.com/ru/post/447614/) - переворот строк и его грабли
 
 
 ## Игры
+
+* [https://habr.com/ru/post/455634/](https://habr.com/ru/post/455634/) - Математика и игра «Сет»
 
 ## Command line, UNIX programms
 
@@ -57,3 +81,5 @@
 ### Английский язык
 * [https://github.com/shimohq/chinese-programmer-wrong-pronunciation](https://github.com/shimohq/chinese-programmer-wrong-pronunciation) - как правильно произносить английские термины в IT и как их могут произносить китайские студенты
 
+### Юмор
+* [Видеоматериалы лектора](https://www.youtube.com/watch?v=XpImIRSDwmI) - первоапрельская шутка.
