@@ -6,6 +6,8 @@
 
 ### Учебники и тьюториалы
 
+* [W3C Tutorial](https://www.w3schools.com/python/python_regex.asp) - по многим прикладным вещам: re, sql, mongoDB, с выполняемыми примерами кода
+
 * [https://github.com/jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) - Python за 100 дней. На китайском, но автоперевод читать можно.
 
 * [pythonprogramming.net](https://pythonprogramming.net/) - Python Fundamentals; Machine Learning; Data analysis; Game development; Web development; Bots; Robotics - control hardware with Python programming and the Rashberry Pi; GUIs - tkinter, PyQt, Kivy; Go
